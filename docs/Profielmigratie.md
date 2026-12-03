@@ -97,6 +97,7 @@ Controleer of de waarden van enumeraties in het bronmodel een stereotype hebben.
 ### Stap 2 — Tags opschonen (bronprofiel staat nog aan)
 1. Dry-run-rapport doornemen: vervallen tags, onbekende tags, ongeldige enumeratiewaarden, lege verplichte velden.
 2. Waar nodig en gewenst `VALUE_REMAP`, `TAG_REMAP`, `TAG_EXCLUDE_FROM_REMOVAL`, `CUSTOM_TAG_ACTIONS` en `STEREOTYPE_REMAP` voor dit model invullen.
+3. Hernoeminsconflicten moeten handmatig opgelost worden omdat er anders informatie verloren kan gaan. Eventueel kunnen tagged values die kome te vervallen ook eerst handmatig worden verwijderd, maar deze worden ook door het script verwijderd. Dat wordt opgenomen in het log-rapport. 
 3. Opnieuw dry-run tot het rapport klopt.
 4. `APPLY_CHANGES = true` en draaien.
 5. Resultaat controleren; bij versiebeheer inchecken.
@@ -105,7 +106,7 @@ Controleer of de waarden van enumeraties in het bronmodel een stereotype hebben.
 Hiermee wordt de stereotype-koppeling van alle modelelementen in één keer van het bron- naar het doelprofiel verlegd. Breng deze wijziging aan in het XMI-bestand van het model dat met SVN is ingechecked. 
 
 1. Controleer welke encoding gebruikt is voor het XMI-bestand (zie de eerste regel van het bestand (`encoding="…"`)).
-2. Open het bestand met een editor die de encoding aankan (Bijvoorbeeld "reopen with encoding" in VSCode)
+2. Open het bestand met een editor die de encoding aankan (Bijvoorbeeld "reopen with encoding" in VSCode, open het bestand en klik onderin de blauwe bal op UTF-8. Selecteer "reopen with encoding")
    Foute encoding kan leiden tot het verlies of verminking van characters met diakrieten etc.
 3. Per voorvoegsel tellen hoe vaak het voorkomt (script uit §3.1). Noteer de aantallen.
 4. Vervangen, **altijd met `FQName=` ervoor en `::` erachter**, zodat vrije tekst (notities, definities) ongemoeid blijft:
