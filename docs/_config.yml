@@ -10,6 +10,8 @@ nav:
     subnav:
       - title: Inhoudsopgave
         path: /
+      - title: Inleiding
+        path: /Inleiding
       - title: Installatie
         path: /Installatie
       - title: Begrippen
@@ -24,7 +26,7 @@ nav:
         path: /Wetenswaardigheden-en-specials
       - title: Tagged Values
         path: /Tagged-values
-      - title: Veel voorkomende foutens
+      - title: Veel voorkomende fouten
         path: /Veelvoorkomende-fouten
 plugins:
   - jekyll-redirect-from

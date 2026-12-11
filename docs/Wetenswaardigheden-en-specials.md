@@ -102,7 +102,8 @@ Bij het samenstellen van het contentmodel van een entiteit kunnen zich 3 situati
 
 In zowel scenario 2 als 3 kunnen zich 2 situaties voordoen. Er kan sprake zijn van een restrictie van een basis entiteit en tegelijkertijd of juist in plaats daarvan kan er sprake kan zijn van een extensie van een basis entiteit. In het eerste geval worden er dus attributen en/of relaties verwijderd uit de entiteit of worden een of meerdere attributen van de entiteit van een afwijkend datatype voorzien. In het tweede geval worden er juist attributen toegevoegd aan de entiteit. De hierboven gedefinieerde scenario’s 2 en 3 worden hieronder besproken.
 
-*Aanscherping entiteit zonder rol verandering*
+#### Aanscherping entiteit zonder rol verandering
+
 Afhankelijk van het domein waarin een entiteit moet worden gebruikt kan er behoefte zijn aan het verwijderen danwel toevoegen van attributen. Sommige attributen hebben gewoon geen functie in het domein of er is bij het opstellen van de basis entiteit geen zicht geweest op de informatie behoefte van het adopterende domein.
 
 Dit wordt opgelost door van het entiteittype een kopie op te nemen in het koppelvlak-UGM met een gespecialiseerde naam. Een voorbeeld hiervan is de NATUURLIJK PERSOON die wordt gebruikt in het kader van een vergunningen systeem. Het desambigueren in UML gebeurt op entiteittype-niveau door de betreffende entiteittype een afwijkende naam te geven (in dit geval bijv. "NatuurlijkPersoon_vergunningen" ).
@@ -115,7 +116,8 @@ Andersom is dit overigens niet geldig. Een tagged-value 'Restriction identifier'
 
 In die zin is het wellicht handig om alle entiteiten met dezelfde tagged-value waarde voor 'Restriction identifier' bij elkaar in een package onder te brengen en die package eenzelfde waarde te geven als de 'Restriction identifier'.
 
-*Aanscherping entiteit met rolverandering*
+#### Aanscherping entiteit met rolverandering
+
 In een koppelvlak-UGM (of een afgeleid UGM zoals UGM-ZKN) kan het voorkomen dat een entiteittype in verschillende rollen (relaties) gebruikt wordt. Er kan dan ook per rol een verschil in behoefte zijn v.w.b. de elementen die opgenomen zijn in de entiteit. Eigenlijk is dat niet anders dan het in de voorgaande paragraaf geschetste scenario. De verwerking is dan ook identiek.
 Een voorbeeld van dit scenario is de NATUURLIJK PERSOON als BETROKKENE in het UGM ZKN. Zie ook onderstaand voorbeeld:
 
@@ -134,7 +136,7 @@ Voor relaties geldt hetzelfde verhaal, de in het voorgaande scenario beschreven 
 Net zoals je op UGM niveau entiteiten kunt aanscherpen kun je dat op BSM niveau ook.
 Verschil is wel dat van de op UGM niveau geschetste scenario's alleen scenario 2 van toepassing kan zijn en dan zelfs alleen nog maar in de restriction variant.
 
-We gaan er vanuit dat een op koppelvlak UGM niveau aangescherpte entiteit altijd 1 op 1 wordt gebruikt in de berichten. Het kan echter voorkomen dat je die entiteit voor een specifiek bericht nog verder wil aanscherpen. In dat geval maak je op BSM niveau weer een kopie van de op UGM niveau reeds aangescherpte entiteit, geeft hem weer een desambiguerende naam en ook een nieuwe waarde voor de 'Restriction identifier'. Verder geldt hier hetzelfde als beschreven in de paragraaf *Aanscherping entiteit zonder rol verandering* van de sectie "Meerdere entiteiten gebaseerd op dezelfde entiteittypen":https://kinggemeenten.plan.io/projects/de-nieuwe-aanpak/wiki/Wetenswaardigheden_en_specials#section-6.
+We gaan er vanuit dat een op koppelvlak UGM niveau aangescherpte entiteit altijd 1 op 1 wordt gebruikt in de berichten. Het kan echter voorkomen dat je die entiteit voor een specifiek bericht nog verder wil aanscherpen. In dat geval maak je op BSM niveau weer een kopie van de op UGM niveau reeds aangescherpte entiteit, geeft hem weer een desambiguerende naam en ook een nieuwe waarde voor de 'Restriction identifier'. Verder geldt hier hetzelfde als beschreven in de paragraaf [Aanscherping entiteit zonder rol verandering](#aanscherping-entiteit-zonder-rol-verandering).
 
 ### Custom parameters of stuurgegevens (XML/SOAP)
 
@@ -191,3 +193,20 @@ In een BSM verwijzen de relaties ‘scope’ en ‘start’ van een vraagbericht
 Hiermee garanderen we dat de content van de daarvan afgeleide complexTypes gelijk is aan elkaar.
 De relaties ‘gelijk’ , ‘ vanaf’  en ‘ tot en met’ mogen naar een ander gespecialiseerd entiteittype verwijzen.
 In de complexTypes van gelijk, vanaf en tot en met zijn alle velden optioneel.
+
+## Vergelijken van modellen
+
+Het is mogelijk om m.b.v. Imvertor modellen op twee verschillende manieren met elkaar te vergelijken. Je kunt een model vergelijken met een eerdere release van dat model. Bijv. het SIM van het RGBZ met releasedatum 20230113 kan je vergelijken met de versie met releasedatum 20201005. Je kunt een model echter ook vergelijken met zijn supplier. Bijv. het UGM Klantinteracties kun je vergelijken met het SIM Klantinteracties met release 20230912.
+Om te kunnen vergelijken moeten de releases van de modellen waarmee je wil vergelijken natuurlijk wel succesvol verwerkt zijn met Imvertor.
+
+Bij het configureren van de vergelijking zijn een aantal configuratieproperties van belang waarvan je er minimaal één in je lokale properties bestand zal moeten definiëren.
+
+| Configuratieproperty | Mogelijke waarden | Uitleg |
+| --- | --- | -- |
+| compare | supplier, release, none | Hiermee geef je aan welk soort vergelijking je wil uitvoeren. De default is 'none'. Als je wil vergelijken zul je deze property dus zelf moeten definiëren. |
+| comparekey | id, name | Geeft aan op welke wijze de te vergelijken constructs gematched worden. A.d.h.v. de unieke id of a.d.h.v. de naam. De default voor VNG-R is id. |
+| comparemethod | xmldiff, xmlunit, default | De default is 'default'. Werking van de andere waarden is (nog) niet bekend. |
+| comparerules | KINGSIM, KINGUGM, KINGBSM | De naam van het bestand warain de vergelijkingsregels zijn vastgelegd. Voor SIM, UGM en BSM zijn de defaults KINGSIM resp. KINGUGM en KINGBSM. |
+| comparewith | [YYYYMMDD] | Als bij de 'compare' property 'release' is gedefinieerd moet hier een datum in het formaat 'YYYYMMDD' worden verstrekt. Hiermee definiëer je met welke versie van je model je wil vergelijken. Als je met een release wil vergelijken zul je deze property dus zelf moeten definiëren. |
+
+Het resultaat van de vergelijking is een tabel die je in het IMVERTOR Processing report terug kunt vinden onder de naam 'Release comparison'.

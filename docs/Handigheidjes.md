@@ -58,7 +58,7 @@ Als je handmatig objecten hebt gekopieerd of aangemaakt die gebaseerd zijn op ob
 
 Het toevoegen van relatieklassen kan op 2 manieren. Hieronder worden beide wijzen beschreven echter alleen de tweede wijze is correct omdat dat de enige wijze is waarop het juiste MIM stereotype (Relatieklasse) aan de relatieklasse gekoppeld kan worden.
 
-*Foutief:*
+### <span style="color:red">Foutief</span>:
 
 *Door het koppelen van een class aan een association*
 In dit geval bestaan de association en de class al en wordt de class op de volgende wijze aan de association gekoppeld:
@@ -66,7 +66,7 @@ In dit geval bestaan de association en de class al en wordt de class op de volge
 - Klik met de rechter muistoets op de class en selecteer 'Advanced - Association Class ...';
 - Kies de gewenste association.
 
-*Correct:*
+### <span style="color:green">Correct</span>:
 
 *Door het direct aanmaken van een association class*
 In dit geval worden zowel de association als de class op het moment van aanmaken van de association class gecreëerd.
@@ -120,3 +120,16 @@ Af en toe is het nodig om versie controle van een package te verwijderen. Dit ga
 !https://kinggemeenten.plan.io/attachments/download/161704!
 
 In Enterprise Architect 15.1 kan dit menu gevonden worden via het menu *Publish > Model Exhange > Package Control > Configure > Package Control...*.
+
+## Enumeratie classes in SIM corrigeren
+  
+In een op het MIM gebaseerd SIM heeft een enumeratie het UML-Type 'Enumeration' en het MIM stereotype 'Enumeratie', de enumeratiewaardes daarbinnen krijgen als MIM stereotpe 'Enumeratiewaarde'.
+Een enumeratie kan op verschillende manieren worden vervaardigd, handmatig in de browser, via de MIM Toolbox of d.m.v. een mengvorm van beide, maar al die manieren kennen zo hun tekortkomingen en genereren een enumeratie die (net) niet voldoet aan het MIM. Om die reden komt het nu vaak voor dat een enumeratie class wel het correcte UML-Type en MIM stereotype heeft maar de enumeratiewaarde niet het juiste UML-Type en stereotype.
+  
+Teneinde de enumeraties eenvoudig en snel aan het MIM te laten voldoen is een script vervaardigd waarmee een enumeratie eenvoudig geconverteerd zodat het wel voldoet aan het MIM formaat.
+
+Installeer de laatste versie van het [Correct Enumeration Script](./bestanden/Correct%20Enumeration%20Script%202023-06-09.xml).
+
+Dat kan door het script te importeren via **Configure / Model / Transfer / Import Reference Data / Import File**
+
+Als je dat gedaan hebt zal je zien dat er nu in je 'Specialize' context menu bij het rechtsklikken op een enumeration class de optie 'Scripts / Correct Enumeration' is bijgekomen. De enige voorwaarde voor dit script is dat het Element waarop je dit script toepast van het UML-Type 'Enumeration' is.

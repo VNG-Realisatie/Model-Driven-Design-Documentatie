@@ -2,7 +2,12 @@
 layout: page-with-side-nav
 title: Inhoudsopgave
 ---
+
 Deze Wiki is een inventarisatie van informatie over de Model Driven Design aanpak van VNG Realisatie.  
+
+## [Inleiding](Inleiding)
+
+Uitleg m.b.t. het Waarom, het Wat en het Hoe.
 
 ## [1 Installatie](Installatie)
 
@@ -24,13 +29,14 @@ Procesbeschrijving voor het maken van horizontale SIM's en UGM's en de koppelvla
 **[4.2 Het opstellen van een horizontaal Semantisch InformatieModel](Opstellen-SIM)**<br/>
 **[4.3 Het opstellen van een horizontaal GegevensUitwisselingsModel](Opstellen-UGM)**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[4.3.1 Technische en implementatie-overwegingen](Technische-en-implementatie-overwegingen)**<br/>
-**[4.4 Het opstellen van een koppelvlak](Opstellen-BSM)**
+**[5.4 Het opstellen van een koppelvlak](Opstellen-BSM)**
+
 ## [5 Handreikingen](./Handreikingen.md)
 
 Handreikingen van diverse pluimage.
 
 **[5.1 Werkinstructies](Werkinstructies)**<br/>
-**[5.2 Technieken en handigheidjes](Technieken-en-handigheidjes)**<br/>
+**[5.2 Technieken en handigheidjes](Handigheidjes)**<br/>
 **[5.3 Naamgevingsconventies](Naamgevingsconventies)**
 
 ## [6 Wetenswaardigheden en specials](Wetenswaardigheden-en-specials)

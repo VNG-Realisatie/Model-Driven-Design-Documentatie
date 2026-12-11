@@ -4,12 +4,12 @@ title: Model Driven Design
 ---
 # 4 Model Driven Design
 
-In [3 Het drie-lagen model](./Drielagen-model.md) is al uitgelegd hoe SIM's, UGM's en BSM's met elkaar verweven zijn. In dit hoofdstuk beschrijven we hoe deze modellen daadwerkelijk opgesteld kunnen worden.
+In [3 Het drie-lagen model](./Drielagen-model) is al uitgelegd hoe SIM's, UGM's en BSM's met elkaar verweven zijn. In dit hoofdstuk beschrijven we hoe deze modellen daadwerkelijk opgesteld kunnen worden.
 Als handige start kan het [template Enterprise Architect bestand](./bestanden/Standaard-basis.EAP) als basis worden genomen. Dit bevat een initiële folder structuur en verder alleen modellen die je nodig zou kunnen hebben, bijv. modellen voor datatypes en berichtsoorten.
 
 - In [4.1 Het gebruik van SVN](./Gebruik-van-SVN) wordt beschreven hoe we modellen vanuit Enterprise Architect in een repository kunnen plaatsen en hoe we modellen kunnen ophalen vanuit SVN om te bekijken of bewerken in Enterprise Architect.  
 
-- In [4.2 Het opstellen van een horizontaal Semantisch InformatieModel](./Opstellen-SIM.md) wordt uitgelegd hoe een horizontaal SIM wordt gecreëerd.
+- In [4.2 Het opstellen van een horizontaal Semantisch InformatieModel](./Opstellen-SIM) wordt uitgelegd hoe een horizontaal SIM wordt gecreëerd.
 Voor VNG Realisatie betreft het de SIM's voor de horizontale Informatiemodellen RSGB, RGBZ en imZTC. Echter de nieuwe aanpak zou in de toekomst ook ingezet kunnen worden door andere organisaties die hun eigen horizontale sectormodellen hebben.
 
 - [4.3 Het opstellen van een horizontaal Uitwisselings Gegevens Model](./Opstellen-UGM.md) gaat over het creeren van horizontale UitwiselingsGegevensModellen.
