@@ -11,7 +11,7 @@ Aan de hand daarvan kan het mapping bestand opgesteld worden.
 
 Download het bestand 'determineStereotypesAndTVs.zip' en pak dat uit
 
-1. Download het bestand '[determineStereotypesAndTVs.zip](../blob/Profiel-migratie/docs/bestanden/determineStereotypesAndTVs.zip)' en pak dat uit in de folder 'C:\Temp'. Als het goed is staat daarin dan de folder 'determineStereotypesAndTVs'.
+1. Download het bestand '[determineStereotypesAndTVs.zip](./docs/bestanden/determineStereotypesAndTVs.zip)' en pak dat uit in de folder 'C:\Temp'. Als het goed is staat daarin dan de folder 'determineStereotypesAndTVs'.
    Een andere locatie mag ook maar dan moeten wel de variabelen 'CSV_TOOLBOX' en 'CSV_XMI' in de Excel macro 'MIM_XMI_Vergelijking' aangepast worden (zie Excel bestand van stap 5);
 2. Plaats het profiel bestand (het toolbox xml bestand) in de folder 'C:\Temp\determineStereotypesAndTVs\CreateCSVs\inputXslt'.
    Standaard staat daarin al 'VNGR-MIM-1.2-Grouping-NL.ea-toolbox.xml'. Je mag een andere toolbox gebruiken maar dan moet je wel regel 11 in
