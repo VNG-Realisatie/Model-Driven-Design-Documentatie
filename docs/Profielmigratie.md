@@ -78,7 +78,7 @@ Controleer welk profiel gebruikt is bij het opstellen van het model en welke Ste
 
 Vergelijk de stereotypenamen (het deel na `::`) met de lijst in de bijlage. Voor elk stereotype dat in het doelprofiel **niet** bestaat, een doelstereotype kiezen en opnemen in `STEREOTYPE_REMAP` (in beide scripts) als die te remappen is. Let ook op het metatype: het doelstereotype moet gelden voor hetzelfde soort modelelement (zie kolom *Geldt voor* in de bijlage).
 
-Zie voor het geautomatiseerd uitvoeren van deze vergelijking '[Automatische bepaling Stereotypes en TVs](../Automatische bepaling Stereotypes en TVs.md)'.
+Zie voor het geautomatiseerd uitvoeren van deze vergelijking '[Automatische bepaling Stereotypes en TVs](./Automatische%20bepaling%20Stereotypes%20en%20TVs.md)'.
 
 ### 3.2 Enumeratiewaarden
 Controleer of de waarden van enumeraties in het bronmodel een stereotype hebben. Zo niet, dan koppelt de eindopschoning ze aan `Enumeratiewaarde` (`LINK_ENUM_LITERALS = true`), mits de enumeratie zelf het stereotype `Enumeratie` krijgt. Heeft de enumeratie in de bron een ander stereotype, voeg dat toe aan `ENUM_OWNER_STEREOTYPES`.
