@@ -1723,7 +1723,7 @@ function renderProfileDiffCard(stereoName, migStatus, tagDiffRows) {
     return (
         '<div class="stereotype-block s-refcard">' +
         '<h4 class="stereotype-heading">' + escapeHtml(stereoName) +
-        ' <span class="muted small">(profieldefinitie: ' + escapeHtml(countStr.join(" &middot; ")) + ')</span></h4>' +
+        ' <span class="muted small">(profieldefinitie: ' + escapeHtml(countStr.join(" · ")) + ')</span></h4>' +
         '<details><summary class="muted small">Toon volledige tagged-value-definitievergelijking</summary>' +
         '<table class="tagtable"><thead><tr><th>Tagged value</th><th>Status</th><th>Afwijkende velden</th></tr></thead>' +
         "<tbody>" + rowsHtml.join("") + "</tbody></table>" +
