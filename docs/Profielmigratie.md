@@ -98,8 +98,8 @@ Controleer of de waarden van enumeraties in het bronmodel een stereotype hebben.
 
 ### Stap 2 — Tags opschonen (bronprofiel staat nog aan)
 1. Dry-run-rapport doornemen: vervallen tags, onbekende tags, ongeldige enumeratiewaarden, lege verplichte velden.
-2. Waar nodig en gewenst `VALUE_REMAP`, `TAG_REMAP`, `TAG_EXCLUDE_FROM_REMOVAL`, `CUSTOM_TAG_ACTIONS` en `STEREOTYPE_REMAP` voor dit model invullen.
-3. Hernoeminsconflicten moeten handmatig opgelost worden omdat er anders informatie verloren kan gaan. Eventueel kunnen tagged values die kome te vervallen ook eerst handmatig worden verwijderd, maar deze worden ook door het script verwijderd. Dat wordt opgenomen in het log-rapport. 
+2. Waar nodig een gewenst `VALUE_REMAP`, `TAG_REMAP`, `TAG_EXCLUDE_FROM_REMOVAL`, `CUSTOM_TAG_ACTIONS` en `STEREOTYPE_REMAP` voor dit model invullen.
+3. Hernoemingsconflicten moeten handmatig opgelost worden omdat er anders informatie verloren kan gaan. Eventueel kunnen tagged values die kome te vervallen ook eerst handmatig worden verwijderd, maar deze worden ook door het script verwijderd. Dat wordt opgenomen in het log-rapport. 
 3. Opnieuw dry-run tot het rapport klopt.
 4. `APPLY_CHANGES = true` en draaien.
 5. Resultaat controleren; bij versiebeheer inchecken.
