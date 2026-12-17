@@ -110,8 +110,8 @@ Hiermee wordt de stereotype-koppeling van alle modelelementen in één keer van 
 1. Controleer welke encoding gebruikt is voor het XMI-bestand (zie de eerste regel van het bestand (`encoding="…"`)).
 2. Open het bestand met een editor die de encoding aankan (Bijvoorbeeld "reopen with encoding" in VSCode, open het bestand en klik onderin de blauwe bal op UTF-8. Selecteer "reopen with encoding")
    Foute encoding kan leiden tot het verlies of verminking van characters met diakrieten etc.
-3. Per voorvoegsel tellen hoe vaak het voorkomt (script uit §3.1). Noteer de aantallen.
-4. Vervangen, **altijd met `FQName=` ervoor en `::` erachter**, zodat vrije tekst (notities, definities) ongemoeid blijft:
+3. Per voorvoegsel (bijv. 'VNGR SIM+Grouping NL') tellen hoe vaak het voorkomt (script uit §3.1). Noteer de aantallen.
+4. Vervang de eerder gevonden waarde die overeenkomt met het oude profiel (bijv. 'VNGR SIM+Grouping NL') door de waarde die overeenkomt met het nieuwe profiel (bijv. 'VNGR MIM 1-2 Grouping NL'), **altijd met `FQName=` ervoor en `::` erachter**, zodat vrije tekst (notities, definities) ongemoeid blijft:
    Doe je het in een teksteditor (bijv. Notepad++ of VSCode): gewoon tekst-zoeken gebruiken, geen reguliere expressie (tekens als `+` en `.` hebben daar een speciale betekenis), en opslaan in dezelfde codering als het origineel. EA schrijft de XMI als één lange regel.
    In Notepad++ geef je de codering voorafgaand aan het opslaan aan in het menu ‘Encoding’
 5. Controleer met de telling uit §3.1 op het nieuwe bestand:
